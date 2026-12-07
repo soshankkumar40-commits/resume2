@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soshank Kumar - Resume</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8edf5;
+    color: #333;
+    padding: 25px;
+}
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    box-shadow: 0 5px 25px #aaa;
+}
+
+.left {
+    background: #172554;
+    color: white;
+    padding: 30px 22px;
+}
+
+.right {
+    padding: 35px 30px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.profile h2 {
+    font-size: 19px;
+    margin: 15px 0 5px;
+}
+
+.profile p {
+    color: #cbd5e1;
+}
+
+h3 {
+    border-bottom: 2px solid #f59e0b;
+    padding-bottom: 7px;
+    margin: 25px 0 12px;
+    color: #f59e0b;
+}
+
+.right h3 {
+    color: #172554;
+    border-bottom: 2px solid #172554;
+}
+
+p, li {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.item {
+    margin-bottom: 17px;
+}
+
+.contact p {
+    margin: 10px 0;
+    word-break: break-word;
+}
+
+.skill {
+    background: #334155;
+    padding: 7px;
+    border-radius: 5px;
+    margin: 7px 0;
+    font-size: 13px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media(max-width:650px) {
+    .resume {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+    .resume {
+        box-shadow: none;
+    }
+    button {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+<!-- LEFT SECTION -->
+
+<div class="left">
+
+<div class="profile">
+<img src="photo.jpg" alt="Profile Photo">
+
+<h2>Soshank Kumar</h2>
+<p>B.Tech Computer Science Student</p>
+</div>
+
+<div class="contact">
+<h3>CONTACT</h3>
+
+<p>📞 +91 XXXXXXXXXX</p>
+<p>✉️ yourmail@gmail.com</p>
+<p>📍 Buxar, Bihar, India</p>
+
+</div>
+
+<h3>TECHNICAL SKILLS</h3>
+
+<div class="skill">Java</div>
+<div class="skill">C Programming</div>
+<div class="skill">C++</div>
+<div class="skill">Python</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+
+<h3>SOFT SKILLS</h3>
+
+<ul>
+<li>Problem Solving</li>
+<li>Communication</li>
+<li>Teamwork</li>
+<li>Quick Learning</li>
+</ul>
+
+<h3>INTERESTS</h3>
+
+<ul>
+<li>Coding</li>
+<li>Web Development</li>
+<li>Learning Technology</li>
+</ul>
+
+</div>
+
+<!-- RIGHT SECTION -->
+
+<div class="right">
+
+<h1>Soshank Kumar</h1>
+<p><b>Computer Science Engineering Student</b></p>
+
+<h3>CAREER OBJECTIVE</h3>
+
+<p>
+To obtain an opportunity in a reputed organization
+where I can apply my programming skills, improve
+my technical knowledge and contribute to the
+growth of the organization.
+</p>
+
+<h3>EDUCATION</h3>
+
+<div class="item">
+<b>B.Tech - Computer Science Engineering</b>
+<p>Currently Pursuing</p>
+<p>College: Your College Name</p>
+</div>
+
+<div class="item">
+<b>Intermediate (12th)</b>
+<p>Percentage: 74%</p>
+</div>
+
+<div class="item">
+<b>Matriculation (10th)</b>
+<p>Percentage: 80%</p>
+</div>
+
+<h3>PROJECTS</h3>
+
+<div class="item">
+<b>1. Student Portfolio Website</b>
+<p>
+Created a personal portfolio website using
+HTML and CSS to display personal information,
+education and skills.
+</p>
+</div>
+
+<div class="item">
+<b>2. Ludo Game</b>
+<p>
+Developed a basic four-player Ludo game
+using HTML, CSS and JavaScript.
+</p>
+</div>
+
+<h3>PERSONAL DETAILS</h3>
+
+<p><b>Name:</b> Soshank Kumar</p>
+<p><b>Location:</b> Buxar, Bihar</p>
+<p><b>Nationality:</b> Indian</p>
+
+<h3>DECLARATION</h3>
+
+<p>
+I hereby declare that all the information
+provided above is true to the best of my knowledge.
+</p>
+
+<br>
+
+<p><b>Place:</b> ____________</p>
+<p><b>Date:</b> ____________</p>
+
+<p style="text-align:right;margin-top:20px;">
+<b>Signature</b><br>
+Soshank Kumar
+</p>
+
+</div>
+
+</div>
+
+<button onclick="window.print()">Download / Print Resume</button>
+
+</body>
+</html>
